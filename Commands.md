@@ -1,14 +1,18 @@
 # OsuCelebrity Commands
 
-## Main Commands
+## TwitchCommands
 
-**!spec [name]** : Adds a player to the specatator queue. Works both in twitch chat & ingame. If you message the bot ingame without putting a name it add you to the queue. Example: `!spec Tillerino`
+**!spec [name]** : Request to spectate a player. They'll be added to the player queue. If they're already in the queue, this adds a vote for the player and they'll be spectated sooner.
 
-**!dank** : Influences the remaining time left for the player being spectated to be increased. (Twitch chat only)
+**!dank** : Influences the remaining time left for the player being spectated to be increased.
 
-**!skip** : Influences the remaining time left for the player being spectated to be decreased. (Twitch chat only)
+**!skip** : Influences the remaining time left for the player being spectated to be decreased.
 
 ## Ingame Commands
+
+**!spec [name]** : Request to spectate a player.
+
+**!spec**: Request to spectate yourself.
 
 **!mute** : Stops OsuCelebrity from messaging you ingame.
 
