@@ -1,6 +1,6 @@
 # OsuCelebrity Commands
 
-## TwitchCommands
+## Twitch Commands
 
 **!spec [name]** : Request to spectate a player. They'll be added to the player queue. If they're already in the queue, this adds a vote for the player and they'll be spectated sooner.
 
@@ -21,6 +21,8 @@
 **!optout** : Prevents OsuCelebrity from spectating you ingame and people will no longer be able to queue you.
 
 **!optin** : Allows OsuCelebrity to spectate you ingame and add you to queues again.
+
+**!gamemode [osu/ctb/taiko/mania]** : Sets your main game mode 
 
 ## Moderator Only Commands 
 
