@@ -96,4 +96,4 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 
 **!ez** : Who said EZ is always easy? Keepo
 
-**!fl** : A FL or torch in British English, is a portable hand-held electric light 4Head
+**!fl** : I'm stuck in the dark but you're my FL 4Head
