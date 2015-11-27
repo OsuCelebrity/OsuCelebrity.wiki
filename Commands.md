@@ -46,7 +46,7 @@
 
 **!ctb** : #TEAMCTB
 
-**!ripstream** : 
+**!ripstream** : But I thought it was 24/7 
 
 **!rip** : You know what rymes with rip? !skip Kappa
 
