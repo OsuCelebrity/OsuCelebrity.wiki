@@ -8,15 +8,45 @@
 
 **!skip** : Influences the remaining time left for the player being spectated to be decreased.
 
-**!evenif** : TATOE! ~
-
 **!help** : Shows this page
 
-**!bancho** : BANCHO WTF
+**!faq** : Shows the FAQ wiki page
 
 **!skin** : Shows a link to download the skin
 
+## Ingame Commands
+
+**!spec [name]** : Request to spectate a player.
+
+**!spec**: Request to spectate yourself.
+
+**!mute** : Stops OsuCelebrity from messaging you ingame.
+
+**!unmute** : Allows OsuCelebrity to message you ingame.
+
+**!optout** : Prevents OsuCelebrity from spectating you ingame and people will no longer be able to queue you.
+
+**!optin** : Allows OsuCelebrity to spectate you ingame and add you to queues again.
+
+**!gamemode [osu/ctb/taiko/mania]** : Sets your main game mode 
+
+## Moderator Only Commands 
+
+_These tend to not work even if you're a moderator. This is because twitch's IRC is very unreliable. See https://github.com/OsuCelebrity/OsuCelebrity/issues/30. We can set up your account so these commands work ingame as well._
+
+**!forcespec [name]** : Ignores queue and automatically starts spectating a player.
+
+**!forceskip [name]** : Automatically skips the player if they are currently being spectated.
+
+**!fix**: Kills the osu client and restarts it. Use if screen is black!
+
+## Twitch meme spam
+
+**!bancho** : BANCHO WTF
+
 **!devblog1-5** : Dev Blogs
+
+**!evenif** : TATOE! ~
 
 **!scarletrose** : The Hardest Map Kappa
 
@@ -65,27 +95,3 @@
 **!banchospam** : Bancho spams us constant info whether or not someone is idle/active.
 
 **!ez** : Who said EZ is always easy? Keepo
-
-**!faq** : Shows the FAQ wiki page
-
-## Ingame Commands
-
-**!spec [name]** : Request to spectate a player.
-
-**!spec**: Request to spectate yourself.
-
-**!mute** : Stops OsuCelebrity from messaging you ingame.
-
-**!unmute** : Allows OsuCelebrity to message you ingame.
-
-**!optout** : Prevents OsuCelebrity from spectating you ingame and people will no longer be able to queue you.
-
-**!optin** : Allows OsuCelebrity to spectate you ingame and add you to queues again.
-
-**!gamemode [osu/ctb/taiko/mania]** : Sets your main game mode 
-
-## Moderator Only Commands 
-
-**!forcespec [name]** : Ignores queue and automatically starts spectating a player.
-
-**!forceskip [name]** : Automatically skips the player if they are currently being spectated.
