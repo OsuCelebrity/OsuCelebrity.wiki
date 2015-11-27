@@ -103,3 +103,5 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 **!whatis** : osu!celebrity allows people to publicly spectate and discuss osu players across all game modes. osu!celebrity is now in !beta
 
 **!baka** : ①ーー ②ーー ⑨ーーーーーーー！
+
+**!lvl** : http://mikuia.tv/levels/osucelebrity
