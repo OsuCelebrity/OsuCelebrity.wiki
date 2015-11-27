@@ -76,7 +76,7 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 
 **!ctb** : #TEAMCTB
 
-**!ripstream** : But I thought it was 24/7 
+**!ripstream** : But I thought it was 24/7 BibleThump
 
 **!rip** : You know what rymes with rip? !skip Kappa
 
@@ -84,16 +84,14 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 
 **!spacetime** : S P A C E T I M E !
 
-**!stdno** : How to even stand-DansGame
+**!stdno** : How to even stand- DansGame
 
-**!std** : #TEAMSTANDARD
+**!std** : #TEAM ... PuppeyFace we're THE STANDARD anyway
 
-**!beta** : We might !force at times so keep cool Keepo
+**!beta** : We might !force or break at times so keep cool Keepo
 
 **!radio** : Welcome to OsuRadio - BETA (Hear Player Misses!)
 
 **!banchospam** : Bancho spams us constant info whether or not someone is idle/active.
 
 **!ez** : Who said EZ is always easy? Keepo
-
-**!fl** : I'm stuck in the dark but you're my FL 4Head
