@@ -8,6 +8,66 @@
 
 **!skip** : Influences the remaining time left for the player being spectated to be decreased.
 
+**!evenif** : TATOE! ~
+
+**!help** : Shows this page
+
+**!bancho** : BANCHO WTF
+
+**!skin** : Shows a link to download the skin
+
+**!devblog1-5** : Dev Blogs
+
+**!scarletrose** : The Hardest Map Kappa
+
+**!mememaps** : Shows a list of maps that have a special thing when somebody plays these maps
+
+**!cannot** : Shows why the user cannot be added to the queue
+
+**!leaderboard** : Shows the leaderboard
+
+**!mania** : #TEAMMANIA 
+
+**!maniano** :  #TEAMGTFOMANIA DansGame
+
+**!moshimoshi** : Kappa desu~
+
+**!github** : Shows a link to the github page
+
+**!memepls** :  SwiftRage WE WANT MEME MAPS SwiftRage
+
+**!itsudemoo**: ITSUDEMOO ~
+
+**!taikono** : Wow taiko amazin- ResidentSleeper
+
+**!taiko** : #TEAMTAIKO
+
+**!ctbno** : Catch The Be- ResidentSleeper
+
+**!ctb** : #TEAMCTB
+
+**!ripstream** : 
+
+**!rip** : You know what rymes with rip? !skip Kappa
+
+**!celebcommands** : Goes to (http://kevinjmullin.com/modules.php?name=Your_Account&op=userinfo&username=JadeCornis) [?]
+
+**!spacetime** : S P A C E T I M E !
+
+**!stdno** : How to even stand-DansGame
+
+**!std** : #TEAMSTANDARD
+
+**!beta** : We might !force at times so keep cool Keepo
+
+**!radio** : Welcome to OsuRadio - BETA (Hear Player Misses!)
+
+**!banchospam** : Bancho spams us constant info whether or not someone is idle/active.
+
+**!ez** : Who said EZ is always easy? Keepo
+
+**!faq** : Shows the FAQ wiki page
+
 ## Ingame Commands
 
 **!spec [name]** : Request to spectate a player.
