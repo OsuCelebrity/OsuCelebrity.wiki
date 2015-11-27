@@ -105,3 +105,5 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 **!baka** : ①ーー ②ーー ⑨ーーーーーーー！
 
 **!lvl** : http://mikuia.tv/levels/osucelebrity
+
+**!copy** : O-oooooooooo AAAAE-A-A-I-A-U- JO-oooooooooooo AAE-O-A-A-U-U-A- E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAAAA
