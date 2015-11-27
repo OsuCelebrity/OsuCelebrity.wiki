@@ -95,3 +95,11 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 **!banchospam** : Bancho spams us constant info whether or not someone is idle/active.
 
 **!ez** : Who said EZ is always easy? Keepo
+
+**!osu** : Go get osu! while it's still free! SeemsGood https://osu.ppy.sh/p/download
+
+**!tei** : TEI TEI TEI TEI TEI WI~~~
+
+**!whatis** : osu!celebrity allows people to publicly spectate and discuss osu players across all game modes. osu!celebrity is now in !beta
+
+**!baka** : ①ーー ②ーー ⑨ーーーーーーー！
