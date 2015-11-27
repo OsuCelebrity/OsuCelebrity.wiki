@@ -95,3 +95,5 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 **!banchospam** : Bancho spams us constant info whether or not someone is idle/active.
 
 **!ez** : Who said EZ is always easy? Keepo
+
+**!fl** : A FL or torch in British English, is a portable hand-held electric light 4Head
