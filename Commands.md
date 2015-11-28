@@ -87,7 +87,7 @@ string, the player is skipped.
 
 **!rip** : You know what rymes with rip? !skip Kappa
 
-**!celebcommands** : Goes to (http://kevinjmullin.com/modules.php?name=Your_Account&op=userinfo&username=JadeCornis) [?]
+**!celebcommands** : unknown
 
 **!spacetime** : S P A C E T I M E !
 
