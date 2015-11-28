@@ -40,6 +40,8 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 
 **!fix**: Kills the osu client and restarts it. Use if screen is black!
 
+**!timeout [minutes] [player]**: prevents a player from being spectated for a defined abount of time.
+
 ## Twitch meme spam
 
 **!bancho** : BANCHO WTF
