@@ -32,8 +32,6 @@
 
 ## Moderator Only Commands 
 
-_These tend to not work even if you're a moderator. This is because twitch's IRC is very unreliable. See https://github.com/OsuCelebrity/OsuCelebrity/issues/30. We can set up your account so these commands work ingame as well._
-
 **!forcespec [name]** : Ignores queue and automatically starts spectating a player.
 
 **!forceskip [name]** : Automatically skips the player if they are currently being spectated.
