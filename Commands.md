@@ -107,3 +107,11 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 **!lvl** : http://mikuia.tv/levels/osucelebrity
 
 **!copy** : O-oooooooooo AAAAE-A-A-I-A-U- JO-oooooooooooo AAE-O-A-A-U-U-A- E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAAAA
+
+**!respect** : Respect the spectatee and their chat. PJHarley
+
+**!edgy** : Wow so edgy OMGScoots
+
+**!danke** : Did you mean !dank? KappaRoss
+
+**!vote**: Did you mean !spec? EleGiggle
