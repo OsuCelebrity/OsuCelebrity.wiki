@@ -6,10 +6,6 @@ Wow, we're really sorry about that. We don't have perfect information and if we 
 
 Go ingame and send !gamemode [osu/ctb/taiko/mania] to the OsuCelebrity account!
 
-**I can't add X to the queue**
-
-To be added to the queue, X needs to have 100 plays and need to have played in the last 24 hours. If you don't play standard osu!, go ingame and send !gamemode [osu/ctb/taiko/mania] to the OsuCelebrity account!
-
 **It keeps removing X from the queue**
 
 Looks like X is offline.
