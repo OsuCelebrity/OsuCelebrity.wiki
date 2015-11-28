@@ -42,6 +42,11 @@ _These tend to not work even if you're a moderator. This is because twitch's IRC
 
 **!timeout [minutes] [player]**: prevents a player from being spectated for a defined abount of time.
 
+**!banmaps**: adds a beatmap name filter. If a beatmap is played with a name that starts with the given filter
+string, the player is skipped.
+
+**!boost**: puts a player at the top of the queue, but not immediately spec them.
+
 ## Twitch meme spam
 
 **!bancho** : BANCHO WTF
