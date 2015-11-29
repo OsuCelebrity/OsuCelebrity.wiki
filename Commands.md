@@ -47,11 +47,13 @@ string, the player is skipped.
 
 ## Twitch Chat Spams
 
-### Informative Spam
+### Informative Spams
 
 **!whatis** : osu!celebrity allows people to publicly spectate and discuss osu players across all game modes. osu!celebrity is now in !beta
 
 **!beta** : We might !force or break at times so keep cool Keepo
+
+**!leaderboard** : Shows the leaderboard
 
 **!mode** : Send "!gamemode standard/taiko/ctb/mania" to osucelebrity in osu! to set your preferred game mode. Show your true power!
 
@@ -67,9 +69,13 @@ string, the player is skipped.
 
 **!link** : Whisper link to mods for permission! /w MingLee
 
-### Meme Spam
+**!osu** : Go get osu! while it's still free! SeemsGood https://osu.ppy.sh/p/download
 
-**!leaderboard** : Shows the leaderboard
+**!lvl** : http://mikuia.tv/levels/osucelebrity
+
+### osu! Gameplay Spams
+
+**!bancho** : BANCHO WTF
 
 **!std** : #TEAM ... PuppeyFace we're THE STANDARD anyway
 
@@ -87,44 +93,40 @@ string, the player is skipped.
 
 **!maniano** :  #TEAMGTFOMANIA DansGame
 
-**!bancho** : BANCHO WTF
+**!memepls** :  SwiftRage WE WANT MEME MAPS SwiftRage
 
-**!devblog1-5** : Dev Blogs
+**!ez** : Who said EZ is always easy? Keepo
+
+### Beatmap Specific Meme Spams
 
 **!evenif** : TATOE! ~
 
 **!scarletrose** : The Hardest Map Kappa
 
-**!moshimoshi** : Kappa desu~
+**!copy** : O-oooooooooo AAAAE-A-A-I-A-U- JO-oooooooooooo AAE-O-A-A-U-U-A- E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAAAA
 
-**!memepls** :  SwiftRage WE WANT MEME MAPS SwiftRage
+**!spacetime** : S P A C E T I M E !
+
+**!baka** : ①ーー ②ーー ⑨ーーーーーーー！
 
 **!itsudemoo**: ITSUDEMOO ~
+
+### General Memes
+
+**!devblog1-5** : Dev Blogs
+
+**!moshimoshi** : Kappa desu~
 
 **!ripstream** : But I thought it was 24/7 BibleThump
 
 **!rip** : You know what rhymes with rip? !skip Kappa
 
-**!spacetime** : S P A C E T I M E !
+**!spank** : You know what rhymes with spank? !dank KappaPride
 
 **!radio** : Welcome to OsuRadio - BETA (Hear Player Misses!)
-
-**!ez** : Who said EZ is always easy? Keepo
-
-**!osu** : Go get osu! while it's still free! SeemsGood https://osu.ppy.sh/p/download
-
-**!tei** : TEI TEI TEI TEI TEI WI~~~
-
-**!baka** : ①ーー ②ーー ⑨ーーーーーーー！
-
-**!lvl** : http://mikuia.tv/levels/osucelebrity
-
-**!copy** : O-oooooooooo AAAAE-A-A-I-A-U- JO-oooooooooooo AAE-O-A-A-U-U-A- E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAAAA
 
 **!edgy** : Wow so edgy OMGScoots
 
 **!danke** : Did you mean !dank? KappaRoss
-
-**!spank** : You know what rhymes with spank? !dank KappaPride
 
 **!fancy** : ℳℰℳℰS
