@@ -45,7 +45,45 @@ string, the player is skipped.
 
 **!boost [name]**: puts a player at the top of the queue, but not immediately spec them.
 
-## Twitch meme spam
+## Twitch Chat Spams
+
+# Informative Spam
+
+**!whatis** : osu!celebrity allows people to publicly spectate and discuss osu players across all game modes. osu!celebrity is now in !beta
+
+**!beta** : We might !force or break at times so keep cool Keepo
+
+**!banchospam** : Bancho spams us constant info whether or not someone is idle/active.
+
+**!mememaps** : Shows a list of maps that give special background effects whenever somebody plays these maps
+
+**!github** : Shows a link to the github page
+
+**!respect** : Respect the spectatee and their chat. PJHarley
+
+**!art** : Get (at least) a free boost by having your stream art accepted into our slideshows! KappaRoss
+
+**!link** : Whisper link to mods for permission! /w MingLee
+
+# Meme Spam
+
+**!leaderboard** : Shows the leaderboard
+
+**!std** : #TEAM ... PuppeyFace we're THE STANDARD anyway
+
+**!stdno** : How to even stand- DansGame
+
+**!taiko** : #TEAMTAIKO
+
+**!taikono** : Wow taiko amazin- ResidentSleeper
+
+**!ctb** : #TEAMCTB
+
+**!ctbno** : Catch The Be- ResidentSleeper
+
+**!mania** : #TEAMMANIA 
+
+**!maniano** :  #TEAMGTFOMANIA DansGame
 
 **!bancho** : BANCHO WTF
 
@@ -55,49 +93,19 @@ string, the player is skipped.
 
 **!scarletrose** : The Hardest Map Kappa
 
-**!mememaps** : Shows a list of maps that have a special thing when somebody plays these maps
-
-**!cannot** : Shows why the user cannot be added to the queue
-
-**!leaderboard** : Shows the leaderboard
-
-**!mania** : #TEAMMANIA 
-
-**!maniano** :  #TEAMGTFOMANIA DansGame
-
 **!moshimoshi** : Kappa desu~
-
-**!github** : Shows a link to the github page
 
 **!memepls** :  SwiftRage WE WANT MEME MAPS SwiftRage
 
 **!itsudemoo**: ITSUDEMOO ~
 
-**!taikono** : Wow taiko amazin- ResidentSleeper
-
-**!taiko** : #TEAMTAIKO
-
-**!ctbno** : Catch The Be- ResidentSleeper
-
-**!ctb** : #TEAMCTB
-
 **!ripstream** : But I thought it was 24/7 BibleThump
 
-**!rip** : You know what rymes with rip? !skip Kappa
-
-**!celebcommands** : unknown
+**!rip** : You know what rhymes with rip? !skip Kappa
 
 **!spacetime** : S P A C E T I M E !
 
-**!stdno** : How to even stand- DansGame
-
-**!std** : #TEAM ... PuppeyFace we're THE STANDARD anyway
-
-**!beta** : We might !force or break at times so keep cool Keepo
-
 **!radio** : Welcome to OsuRadio - BETA (Hear Player Misses!)
-
-**!banchospam** : Bancho spams us constant info whether or not someone is idle/active.
 
 **!ez** : Who said EZ is always easy? Keepo
 
@@ -105,18 +113,18 @@ string, the player is skipped.
 
 **!tei** : TEI TEI TEI TEI TEI WI~~~
 
-**!whatis** : osu!celebrity allows people to publicly spectate and discuss osu players across all game modes. osu!celebrity is now in !beta
-
 **!baka** : ①ーー ②ーー ⑨ーーーーーーー！
 
 **!lvl** : http://mikuia.tv/levels/osucelebrity
 
 **!copy** : O-oooooooooo AAAAE-A-A-I-A-U- JO-oooooooooooo AAE-O-A-A-U-U-A- E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAAAA
 
-**!respect** : Respect the spectatee and their chat. PJHarley
-
 **!edgy** : Wow so edgy OMGScoots
 
 **!danke** : Did you mean !dank? KappaRoss
 
-**!vote**: Did you mean !spec? EleGiggle
+**!spank** : You know what rhymes with spank? !dank KappaPride
+
+**!fancy** : ℳℰℳℰS
+
+**!mode** : Send "!gamemode standard/taiko/ctb/mania" to osucelebrity in osu! to set your preferred game mode. Show your true power!
