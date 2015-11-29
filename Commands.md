@@ -47,11 +47,13 @@ string, the player is skipped.
 
 ## Twitch Chat Spams
 
-# Informative Spam
+### Informative Spam
 
 **!whatis** : osu!celebrity allows people to publicly spectate and discuss osu players across all game modes. osu!celebrity is now in !beta
 
 **!beta** : We might !force or break at times so keep cool Keepo
+
+**!mode** : Send "!gamemode standard/taiko/ctb/mania" to osucelebrity in osu! to set your preferred game mode. Show your true power!
 
 **!banchospam** : Bancho spams us constant info whether or not someone is idle/active.
 
@@ -65,7 +67,7 @@ string, the player is skipped.
 
 **!link** : Whisper link to mods for permission! /w MingLee
 
-# Meme Spam
+### Meme Spam
 
 **!leaderboard** : Shows the leaderboard
 
@@ -126,5 +128,3 @@ string, the player is skipped.
 **!spank** : You know what rhymes with spank? !dank KappaPride
 
 **!fancy** : ℳℰℳℰS
-
-**!mode** : Send "!gamemode standard/taiko/ctb/mania" to osucelebrity in osu! to set your preferred game mode. Show your true power!
