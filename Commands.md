@@ -73,6 +73,8 @@ string, the player is skipped.
 
 **!lvl** : http://mikuia.tv/levels/osucelebrity
 
+**!twitter** : Check us out at https://twitter.com/OsuCelebrity FuzzyOtterOO
+
 ### osu! Gameplay Spams
 
 **!bancho** : BANCHO WTF
