@@ -75,6 +75,12 @@ string, the player is skipped.
 
 **!twitter** : Check us out at https://twitter.com/OsuCelebrity FuzzyOtterOO
 
+**!timerecord**: Longest Time: http://puu.sh/lLeGQ/5866df6a2f.jpg
+
+**!streamtitle**: Give us a funny stream title for next stream (not too long) and get a free !boost
+
+**!exp**: My osucelebrity experience NotLikeThis
+
 ### osu! Gameplay Spams
 
 **!bancho** : BANCHO WTF
