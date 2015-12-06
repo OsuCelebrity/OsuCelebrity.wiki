@@ -16,3 +16,7 @@ X:
 **I have an idea for OsuCelebrity!**
 
 /w (whisper) the mods or send us a tweet @OsuCelebrity !
+
+**I want to send a link on the chat!**
+
+/w (whisper) a mod and wait for the !permit before posting the link!
