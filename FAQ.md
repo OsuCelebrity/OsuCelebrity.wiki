@@ -12,3 +12,7 @@ X:
 * is Offline.
 * has < 1500 playcount.
 * didn't play a map in the latest 24 hours.
+
+**I have an idea for OsuCelebrity!**
+
+/w (whisper) the mods or send us a tweet @OsuCelebrity !
