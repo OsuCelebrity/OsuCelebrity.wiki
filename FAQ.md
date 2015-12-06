@@ -8,4 +8,7 @@ Go ingame and send !gamemode [osu/ctb/taiko/mania] to the OsuCelebrity account!
 
 **It keeps removing X from the queue**
 
-Looks like X is offline.
+X:
+* is Offline.
+* has < 1500 playcount.
+* didn't play a map in the latest 24 hours.
