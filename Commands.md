@@ -79,8 +79,6 @@ string, the player is skipped.
 
 **!streamtitle**: Give us a funny stream title for next stream (not too long) and get a free !boost
 
-**!exp**: My osucelebrity experience NotLikeThis
-
 ### osu! Gameplay Spams
 
 **!bancho** : BANCHO WTF
@@ -138,3 +136,5 @@ string, the player is skipped.
 **!danke** : Did you mean !dank? KappaRoss
 
 **!fancy** : ℳℰℳℰS
+
+**!exp**: My osucelebrity experience NotLikeThis
