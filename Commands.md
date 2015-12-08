@@ -45,6 +45,8 @@ string, the player is skipped.
 
 **!boost [name]**: puts a player at the top of the queue, but not immediately spec them.
 
+**!extend**: sets the timebar to the maximum value 
+
 ## Twitch Chat Spams
 
 ### Informative Spams
