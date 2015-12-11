@@ -1,5 +1,7 @@
 # OsuCelebrity Commands
 
+OsuCelebrity commands are essential to promoting players and healthy spamming habits within the channel. Feel free to use them to help other players and create a good _meme-ing_ environment. Have fun! :^)
+
 ## Twitch Commands
 
 **!spec [name]** : Request to spectate a player. They'll be added to the player queue. If they're already in the queue, this adds a vote for the player and they'll be spectated sooner.
