@@ -10,7 +10,7 @@ OsuCelebrity commands are essential to promoting players and healthy spamming ha
 
 **!skip** : Influences the remaining time left for the player being spectated to be decreased.
 
-**!help** : Shows this page
+**!help** : For more meme-ingful commands, visit https://github.com/OsuCelebrity/OsuCelebrity/wiki/Commands
 
 **!faq** : Shows the FAQ wiki page
 
