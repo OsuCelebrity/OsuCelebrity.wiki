@@ -73,7 +73,7 @@ string, the player is skipped.
 
 **!osu** : Go get osu! while it's still free! SeemsGood https://osu.ppy.sh/p/download
 
-**!lvl** : http://mikuia.tv/levels/osucelebrity
+**!lvl** : You need some antidote if you're on this list 4Head http://mikuia.tv/levels/osucelebrity
 
 **!twitter** : Check us out at https://twitter.com/OsuCelebrity FuzzyOtterOO
 
