@@ -129,7 +129,7 @@ string, the player is skipped.
 
 **!ripstream** : But I thought it was 24/7 BibleThump
 
-**!rip** : You know what rhymes with rip? !skip Kappa
+**!rip** : You know what rhymes with rip? !skip KappaClaus
 
 **!spank** : You know what rhymes with spank? !dank KappaPride
 
