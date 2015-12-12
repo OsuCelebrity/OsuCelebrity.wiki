@@ -10,7 +10,7 @@ OsuCelebrity commands are essential to promoting players and healthy spamming ha
 
 **!skip** : Influences the remaining time left for the player being spectated to be decreased.
 
-**!help** : For more meme-ingful commands, visit https://github.com/OsuCelebrity/OsuCelebrity/wiki/Commands
+**!help** : For more meme-ingful commands, visit [this page].
 
 **!faq** : Shows the FAQ wiki page
 
@@ -34,20 +34,22 @@ OsuCelebrity commands are essential to promoting players and healthy spamming ha
 
 ## Moderator Only Commands 
 
-**!forcespec [name]** : Ignores queue and automatically starts spectating a player.
-
-**!forceskip [name]** : Automatically skips the player if they are currently being spectated.
+*Most commands here requires a name attached in order to make sure it's for the intended player.*
 
 **!fix**: Kills the osu client and restarts it. Use if screen is black!
-
-**!timeout [minutes] [player]**: prevents a player from being spectated for a defined abount of time.
 
 **!banmaps [string]**: adds a beatmap name filter. If a beatmap is played with a name that starts with the given filter
 string, the player is skipped.
 
+**!forcespec [name]** : Ignores queue and automatically starts spectating a player.
+
+**!forceskip [name]** : Automatically skips the player if they are currently being spectated.
+
+**!timeout [minutes] [name]**: prevents a player from being spectated for a defined amount of time.
+
 **!boost [name]**: puts a player at the top of the queue, but not immediately spec them.
 
-**!extend**: sets the timebar to the maximum value 
+**!extend [name]**: sets the time-bar to the maximum value.
 
 ## Twitch Chat Spams
 
@@ -57,7 +59,7 @@ string, the player is skipped.
 
 **!beta** : We might !force or break at times so keep cool Keepo
 
-**!leaderboard** : Shows the leaderboard
+**!leaderboard** : Shows the leaderboard.
 
 **!mode** : Send "!gamemode standard/taiko/ctb/mania" to osucelebrity in osu! to set your preferred game mode. Show your true power!
 
@@ -65,7 +67,7 @@ string, the player is skipped.
 
 **!mememaps** : Shows a list of maps that give special background effects whenever somebody plays these maps
 
-**!github** : Shows a link to the github page
+**!github** : Shows a link to the github page.
 
 **!respect** : Respect the spectatee and their chat. PJHarley
 
