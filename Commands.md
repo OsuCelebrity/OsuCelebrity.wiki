@@ -69,7 +69,7 @@ string, the player is skipped.
 
 **!github** : Shows a link to the github page.
 
-**!respect** : Respect the spectatee and their chat. PJHarley
+**!respect** : Respect the spectatee and their chat. They are free to opt out. PJHarley
 
 **!art** : Get (at least) a free boost by having your stream art accepted into our slideshows! KappaRoss
 
