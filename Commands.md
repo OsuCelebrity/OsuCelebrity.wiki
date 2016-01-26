@@ -89,6 +89,8 @@ string, the player is skipped.
 
 **!bancho** : BANCHO WTF
 
+**!banchopls** : BANCHO PLS WutFace
+
 **!std** : #TEAM ... PuppeyFace we're THE STANDARD anyway
 
 **!stdno** : How to even stand- DansGame
