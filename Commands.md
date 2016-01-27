@@ -16,6 +16,8 @@ OsuCelebrity commands are essential to promoting players and healthy spamming ha
 
 **!skin** : Shows a link to download the skin
 
+**!guide** : Choose maps about your actual skills; Start playing once you're NEXT in turn; Meme but do not over-meme; Don't NF unless map is basically technically unclearable. Have fun B) 
+
 ## Ingame Commands
 
 **!spec [name]** : Request to spectate a player.
