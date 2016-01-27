@@ -89,6 +89,8 @@ string, the player is skipped.
 
 **!streamtitle**: Give us a funny stream title for next stream (not too long) and get a free !boost
 
+**!scroll**: The osu!mania spectating scroll speed is a confirmed bug https://osu.ppy.sh/forum/t/412456. We're waiting for ppy and his team to straighten things out. :(
+
 ### osu! Gameplay Spams
 
 **!bancho** : BANCHO WTF
