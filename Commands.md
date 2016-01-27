@@ -103,7 +103,7 @@ string, the player is skipped.
 
 **!ctbno** : Catch The Be- ResidentSleeper
 
-**!mania** : #TEAMMANIA 
+**!mania** : #TEAMMANIA MingLee
 
 **!maniano** :  #TEAMGTFOMANIA DansGame
 
