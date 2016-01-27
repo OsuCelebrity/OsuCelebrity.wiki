@@ -85,6 +85,8 @@ string, the player is skipped.
 
 **!timerecord**: Longest Time: http://puu.sh/lLeGQ/5866df6a2f.jpg
 
+**!timerecord2**: http://puu.sh/mLpPQ/c7d15c5f58.jpg
+
 **!streamtitle**: Give us a funny stream title for next stream (not too long) and get a free !boost
 
 ### osu! Gameplay Spams
