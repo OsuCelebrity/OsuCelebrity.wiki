@@ -91,6 +91,9 @@ string, the player is skipped.
 
 **!scroll**: The osu!mania spectating scroll speed is a confirmed bug https://osu.ppy.sh/forum/t/412456. We're waiting for ppy and his team to straighten things out. :(
 
+**!guide**: Choose maps about your actual skills; Start playing once you're NEXT in turn; Meme but do not over-meme; Don't NF unless map is basically technically unclearable. Have fun B)
+
+
 ### osu! Gameplay Spams
 
 **!bancho** : BANCHO WTF
