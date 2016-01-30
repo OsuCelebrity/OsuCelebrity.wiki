@@ -118,7 +118,7 @@ string, the player is skipped.
 
 **!memepls** :  SwiftRage WE WANT MEME MAPS SwiftRage
 
-**!ez** : Who said EZ is always easy? Keepo
+**!ez** : Hardest mod Keepo
 
 ### Beatmap Specific Meme Spams
 
