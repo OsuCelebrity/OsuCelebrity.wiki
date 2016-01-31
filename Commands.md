@@ -73,7 +73,7 @@ string, the player is skipped.
 
 **!respect** : Respect the spectatee and their chat. They are free to opt out. PJHarley
 
-**!art** : Get (at least) a free boost by having your stream art accepted into our slideshows! KappaRoss
+**!art** : You may submit anime 16:9 HD wallpaper / gif to us for the slideshow. Free boost upon acceptance! Send URL to @ReeseWasHere on twitch (PM) or to ReesesPuffs on osu! (PM) PraiseIt 
 
 **!link** : Whisper link to mods for permission! /w MingLee
 
@@ -129,6 +129,10 @@ string, the player is skipped.
 **!copy** : O-oooooooooo AAAAE-A-A-I-A-U- JO-oooooooooooo AAE-O-A-A-U-U-A- E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAAAA
 
 **!copyfancy** : 𝓞-𝓸𝓸𝓸𝓸𝓸𝓸𝓸𝓸𝓸𝓸 𝓐𝓐𝓐𝓐𝓔-𝓐-𝓐-𝓘-𝓐-𝓤- 𝓙𝓞-𝓸𝓸𝓸𝓸𝓸𝓸𝓸𝓸𝓸𝓸𝓸𝓸 𝓐𝓐𝓔-𝓞-𝓐-𝓐-𝓤-𝓤-𝓐- 𝓔-𝒆𝒆𝒆-𝒆𝒆-𝒆𝒆𝒆 𝓐𝓐𝓐𝓐𝓔-𝓐-𝓔-𝓘-𝓔-𝓐-𝓙𝓞-𝓸𝓸𝓸-𝓸𝓸-𝓸𝓸-𝓸𝓸 𝓔𝓔𝓔𝓔𝓞-𝓐-𝓐𝓐𝓐-𝓐𝓐𝓐𝓐𝓐𝓐
+
+**!copyjp** : おーおおおおおおおお ああああえーあーあーいーあーうー じょお-おおおおおおおおおおおお ああえーおーあーあーうーうーあー え-えええーええーえええ ああああえーあーえーいーえーあー じょおーおおおーおおーおお-おお ええええおーあーあああーああああああ
+
+**!copykr** : 오-오오오오오오오오오오 아아아아이-아-아-아이-아-우 저-어어어어어어어어어어어어 아아이-오-아-아-우-우-아- 이-이이이-이이-이이이 아아아아이-아-이-아이-이-아-저-어어어-어어-어어-어어 이이이이오-아-아아아-아아아아아아
 
 **!spacetime** : S P A C E T I M E !
 
