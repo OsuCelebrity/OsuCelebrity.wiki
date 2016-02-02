@@ -4,19 +4,17 @@ OsuCelebrity commands are essential to promoting players and healthy spamming ha
 
 ## Twitch Commands
 
-**!spec [name]** : Request to spectate a player. They'll be added to the player queue. If they're already in the queue, this adds a vote for the player and they'll be spectated sooner.
+**!spec [name] <: comment>** : Request to spectate a player. They'll be added to the player queue. If they're already in the queue, this adds a vote for the player and they'll be spectated sooner. _**Examples:**_ `!spec Tillerino` `!spec ReesesPuffs: TTours`
 
-**!dank** : Influences the remaining time left for the player being spectated to be increased.
+**!dank** : Influences the remaining time left for the player being spectated to be increased. _**Examples:**_ `!dank` `!dank PogChamp dat combo`
 
-**!skip** : Influences the remaining time left for the player being spectated to be decreased.
+**!skip** : Influences the remaining time left for the player being spectated to be decreased. _**Examples:**_ `!skip` `!skip WutFace NotLikeThis`
 
 **!help** : For more meme-ingful commands, visit [this page].
 
-**!faq** : Shows the FAQ wiki page
+**!faq** : Shows the FAQ wiki page.
 
-**!skin** : Shows a link to download the skin
-
-**!guide** : Choose maps about your actual skills; Start playing once you're NEXT in turn; Meme but do not over-meme; Don't NF unless map is basically technically unclearable. Have fun B) 
+**!skin** : Shows a link to download the skin.
 
 ## Ingame Commands
 
@@ -57,13 +55,15 @@ string, the player is skipped.
 
 ### Informative Spams
 
-**!whatis** : osu!celebrity allows people to publicly spectate and discuss osu players across all game modes. osu!celebrity is now in !beta
+**!whatis** : osu!celebrity allows people to spectate and discuss osu! players across all game modes. Now in !beta
 
-**!beta** : We might !force or break at times so keep cool Keepo
+**!how** : !vote <name> to queue someone. !dank if you like current play. !skip if you don't. !help for more.
 
-**!leaderboard** : Shows the leaderboard.
+**!mode** : Send "!gamemode standard/taiko/ctb/mania" to osucelebrity in osu! to set your main game mode. Show your true power!
 
-**!mode** : Send "!gamemode standard/taiko/ctb/mania" to osucelebrity in osu! to set your preferred game mode. Show your true power!
+**!beta** : osu!celebrity might break at times so keep cool Keepo and /w the moderators if anything goes wrong
+
+**!leaderboard** : Leaderboard is based off your time in queue and votes received. Players with longer queue time go to the top, as well as people with more votes.
 
 **!banchospam** : Bancho spams us constant info whether or not someone is idle/active.
 
@@ -71,9 +71,7 @@ string, the player is skipped.
 
 **!github** : Shows a link to the github page.
 
-**!respect** : Respect the spectatee and their chat. They are free to opt out. PJHarley
-
-**!art** : You may submit anime 16:9 HD wallpaper / gif to us for the slideshow. Free boost upon acceptance! Send URL to @ReeseWasHere on twitch (PM) or to ReesesPuffs on osu! (PM) PraiseIt 
+**!art** : Wanted: HD Anime 16:9 wallpaper / gif for the slideshow. Reward of: Free Boost! Contact: send URL to @ReeseWasHere on twitch (PM) or to ReesesPuffs on osu! (PM) PraiseIt 
 
 **!link** : Whisper link to mods for permission! /w MingLee
 
@@ -85,14 +83,11 @@ string, the player is skipped.
 
 **!timerecord**: Longest Time: http://puu.sh/lLeGQ/5866df6a2f.jpg
 
-**!timerecord2**: http://puu.sh/mLpPQ/c7d15c5f58.jpg
+**!timerecord2**: Longest Queue (unofficial): http://puu.sh/mLpPQ/c7d15c5f58.jpg
 
 **!streamtitle**: Give us a funny stream title for next stream (not too long) and get a free !boost
 
-**!scroll**: The osu!mania spectating scroll speed is a confirmed bug https://osu.ppy.sh/forum/t/412456. We're waiting for ppy and his team to straighten things out. :(
-
-**!guide**: Choose maps about your actual skills; Start playing once you're NEXT in turn; Meme but do not over-meme; Don't NF unless map is basically technically unclearable. Have fun B)
-
+**!scroll**: The osu!mania spectator scroll speed experiences a confirmed bug https://osu.ppy.sh/forum/t/412456. Waiting for @ppy and his team to straighten things out. :(
 
 ### osu! Gameplay Spams
 
