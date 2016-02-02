@@ -83,7 +83,7 @@ string, the player is skipped.
 
 **!timerecord**: Longest Time: http://puu.sh/lLeGQ/5866df6a2f.jpg
 
-**!timerecord2**: Longest Queue (unofficial): http://puu.sh/mLpPQ/c7d15c5f58.jpg
+**!timerecord2**: Longest Queued (unofficial): http://i.imgur.com/u6EVWpF.png
 
 **!streamtitle**: Give us a funny stream title for next stream (not too long) and get a free !boost
 
