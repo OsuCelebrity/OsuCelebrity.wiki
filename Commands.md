@@ -36,7 +36,7 @@ OsuCelebrity commands are essential to promoting players and healthy spamming ha
 
 *Most commands here requires a name attached in order to make sure it's for the intended player.*
 
-**!fix**: Kills the osu client and restarts it. Use if screen is black!
+**!fix**: Kills the osu client and restarts it. Use if screen is black! Use `!forcespec` after fixing!
 
 **!banmaps [string]**: adds a beatmap name filter. If a beatmap is played with a name that starts with the given filter
 string, the player is skipped.
@@ -50,6 +50,10 @@ string, the player is skipped.
 **!boost [name]**: puts a player at the top of the queue, but not immediately spec them.
 
 **!extend [name]**: sets the time-bar to the maximum value.
+
+**!freeze** Freezes the health bar and prevents the queue from advancing.
+
+**!unfreeze** Unfreezes the health bar.
 
 ## Twitch Chat Spams
 
