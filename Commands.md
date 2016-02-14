@@ -16,6 +16,12 @@ OsuCelebrity commands are essential to promoting players and healthy spamming ha
 
 **!skin** : Shows a link to download the skin.
 
+**!link** : Links your twitch account to your osu! account.
+
+**!replay** : Links to the twitch replay of the current performance.
+
+**!replay [player]** : Links to the twitch replay of the last performance of this player.
+
 ## Ingame Commands
 
 **!spec [name]** : Request to spectate a player.
