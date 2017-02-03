@@ -83,7 +83,7 @@ string, the player is skipped.
 
 **!art** : Wanted: HD Anime 16:9 wallpaper / gif for the slideshow. Reward of: Free Boost! Contact: send URL to @ReeseWasHere on twitch (PM) or to ReesesPuffs on osu! (PM) PraiseIt 
 
-**!link** : Whisper link to mods for permission! /w MingLee
+**!links** : Whisper link to mods for permission! /w MingLee
 
 **!osu** : Go get osu! while it's still free! SeemsGood https://osu.ppy.sh/p/download
 
